@@ -1,6 +1,6 @@
 export const BaseInfo = {
   name: "HASNAIN HAIDER",
-  position: "Full Stack App Developer",
+  position: "Flutter GDE | Empowering Developers & Shaping Futures",
   description:
     "Flutter Developer specializing in building cross-platform applications, integrating real-time databases, and connecting APIs to create smooth and efficient user experiences.",
   profilePic: "/images/hero1.png",
@@ -9,10 +9,10 @@ export const BaseInfo = {
 export const aboutInfo = {
   title: "Crafting Applications with Passion and Precision",
   description:
-    "I am a Full-Stack Flutter Developer with 3+ years of experience, successfully delivering high-performance, cross-platform applications. I have completed numerous projects with proven client satisfaction and successfully launched several apps on the Google Play Store. With expertise in Flutter & Dart, I specialize in creating seamless user experiences by integrating real-time databases, RESTful APIs, and scalable backend solutions, ensuring reliability, efficiency, and smooth performance in every app I build.",
-  client: "5+",
-  experience: "3+",
-  project: "8+",
+    " Hi, I'm a Flutter Developer with 4+ years of experience building high-performance mobile apps across diverse industries including e-commerce, ride-sharing, education, and healthcare. I specialize in crafting smooth UI/UX, managing complex app states, and integrating scalable APIs to deliver impactful and reliable mobile solutions.",
+  client: "7+",
+  experience: "4+",
+  project: "15+",
   website: "5+",
 };
 
@@ -245,3 +245,4 @@ export const contactData = {
   email: "hasnainhaiderbs2099@gmail.com",
   address: " Islamabad,Pakistan",
 };
+

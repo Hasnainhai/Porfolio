@@ -1,17 +1,19 @@
-export const BaseInfo = {
-  name: "HASNAIN HAIDER",
-  position: "Flutter GDE | Empowering Developers & Shaping Futures",
+from pathlib import Path
+
+content = r'''export const BaseInfo = {
+  name: "HASSNAIN HAIDER",
+  position: "Flutter Developer | Mobile Application Developer",
   description:
-    "Flutter Developer specializing in building cross-platform applications, integrating real-time databases, and connecting APIs to create smooth and efficient user experiences.",
+    "Mobile Application Developer with 5+ years of experience building scalable Android and iOS applications using Flutter and Dart. Skilled in MVVM, clean architecture, Bloc, Riverpod, GetX, REST APIs, WebSockets, Firebase, and third-party integrations. Experienced in delivering secure, high-performance applications deployed on Google Play Store and Apple App Store.",
   profilePic: "/images/hero1.png",
 };
 
 export const aboutInfo = {
-  title: "Crafting Applications with Passion and Precision",
+  title: "Building Scalable Mobile Experiences with Flutter",
   description:
-    " Hi, I'm a Flutter Developer with 4+ years of experience building high-performance mobile apps across diverse industries including e-commerce, ride-sharing, education, and healthcare. I specialize in crafting smooth UI/UX, managing complex app states, and integrating scalable APIs to deliver impactful and reliable mobile solutions.",
+    "Hi, I'm Hassnain Haider, a Mobile Application Developer with 5+ years of experience building scalable Android and iOS applications using Flutter and Dart. I specialize in clean architecture, MVVM, state management, REST API and WebSocket integration, Firebase services, responsive UI, performance optimization, and third-party SDK integrations.",
   client: "7+",
-  experience: "4+",
+  experience: "5+",
   project: "15+",
   website: "5+",
 };
@@ -19,54 +21,58 @@ export const aboutInfo = {
 export const servicesData = [
   {
     id: 1,
-    title: " App Applications",
-    description: "Tailored  apps built with the latest technologies.",
+    title: "Mobile App Development",
+    description:
+      "Scalable cross-platform Android and iOS applications built with Flutter and Dart.",
     icon: "/images/s1.png",
   },
   {
     id: 2,
     title: "E-commerce Apps",
     description:
-      "Secure online stores with user-friendly shopping and payments.",
+      "Secure shopping applications with product catalogs, cart flows, orders, vendor modules, and payments.",
     icon: "/images/s2.png",
   },
   {
     id: 3,
     title: "API Integration",
     description:
-      "Seamless integration for smooth data sharing and functionality.",
+      "Reliable REST API and WebSocket integration for scalable, real-time mobile experiences.",
     icon: "/images/s3.png",
   },
   {
     id: 4,
-    title: "User Interfaces",
+    title: "UI/UX Implementation",
     description:
-      "Engaging, responsive front-end designs for better user experiences.",
+      "Responsive, reusable interfaces converted from Figma and modern product designs.",
     icon: "/images/s4.png",
   },
   {
     id: 5,
-    title: "Database Solutions",
+    title: "Firebase Solutions",
     description:
-      "Efficient and scalable database management for your data needs.",
+      "Firebase Authentication, Firestore, Realtime Database, and Cloud Messaging integrations.",
     icon: "/images/s5.png",
   },
   {
     id: 6,
     title: "Real-Time Features",
-    description: "Add live chat, notifications, and real-time data updates.",
+    description:
+      "Live tracking, notifications, chat, synchronization, and real-time application updates.",
     icon: "/images/s6.png",
   },
   {
     id: 7,
-    title: "Speed Optimization",
-    description: "Boost performance with faster load times and optimization.",
+    title: "Performance Optimization",
+    description:
+      "App optimization focused on responsiveness, reliability, network efficiency, and maintainability.",
     icon: "/images/s7.png",
   },
   {
     id: 8,
-    title: "App Management",
-    description: "Easy content management systems with flexible controls.",
+    title: "App Deployment & Maintenance",
+    description:
+      "Production-ready Android and iOS builds, debugging, testing, maintenance, and release support.",
     icon: "/images/s8.png",
   },
 ];
@@ -74,40 +80,38 @@ export const servicesData = [
 export const projectData = [
   {
     id: 1,
-    title: "Karakoram Cabs (Ride Booking App)",
-    url: "https://github.com/ba138/Karakuram-Cabs",
+    title: "Gemini Secure - Gated Community & Security Management",
+    url: "https://play.google.com/store/apps/details?id=com.geminisecure.nextgen&pcampaignid=web_share",
     video: "/videos/project1.mp4",
   },
   {
     id: 2,
-    title: "Citta App: A Modern E-Commerce Solution for a Vegan Lifestyle",
-    url: "https://github.com/Hasnainhai/CITTA-23",
+    title: "Rajasthan Dry Fruits House - E-Commerce Application",
+    url: "https://play.google.com/store/apps/details?id=com.rjfruits&hl=en",
     video: "/videos/project2.mp4",
   },
   {
     id: 3,
-    title: "Zarozar: Unlocking Multi-Vendor E-Commerce with API Integration",
-    url: "https://github.com/Hasnainhai/Zarozar",
+    title: "Citta23 - Grocery Delivery & Seller Center",
+    url: "https://play.google.com/store/apps/details?id=br.com.w12.programafm&hl=en",
     video: "/videos/project3.mp4",
   },
   {
     id: 4,
-    title: "Rajasthan Dry Fruit: API-Driven Multi-Vendor Platform",
-    url: "https://github.com/ba138/Rajasthan-Dry-Fruits",
+    title: "Nanny Fairy - Subscription-Based Service Marketplace",
+    url: "https://github.com/IntralinkTechnology/nanny_fairy",
     video: "/videos/project4.mp4",
   },
   {
     id: 5,
-    title:
-      "Nanny Fairy: Connecting Families with Trusted Home Service Providers",
-    url: "https://github.com/IntralinkTechnology/nanny_fairy",
+    title: "Wave Rider - Ride Booking Application",
+    url: "https://github.com/Hasnainhai",
     video: "/videos/project5.mp4",
   },
   {
     id: 6,
-    title:
-      "Emos: Bridging Hospitals, Ambulances, and Health Services for Better Care",
-    url: "https://github.com/Hasnainhai/emos",
+    title: "ZaroZar - Multi-Vendor E-Commerce Application",
+    url: "https://github.com/Hasnainhai/Zarozar",
     video: "/videos/project6.mp4",
   },
 ];
@@ -117,95 +121,95 @@ export const skillsData = [
     id: 1,
     title: "Flutter",
     image: "/images/flutter.jpeg",
-    percent: "90%",
+    percent: "95%",
   },
   {
     id: 2,
     title: "Dart",
     image: "/images/dart.jpeg",
-    percent: "97%",
+    percent: "95%",
   },
   {
     id: 3,
     title: "Android",
     image: "/images/android.jpeg",
-    percent: "77%",
+    percent: "85%",
   },
   {
     id: 4,
-    title: "Ios",
+    title: "iOS",
     image: "/images/ios.jpeg",
-    percent: "67%",
+    percent: "80%",
   },
   {
     id: 5,
-    title: "Swift",
-    image: "/images/swift.jpeg",
-    percent: "67%",
+    title: "Kotlin",
+    image: "/images/kotlin.jpeg",
+    percent: "70%",
   },
   {
     id: 6,
-    title: "Kotlin",
-    image: "/images/kotlin.jpeg",
-    percent: "77%",
-  },
-  {
-    id: 7,
-    title: "Java",
-    image: "/images/java.jpeg",
+    title: "Swift",
+    image: "/images/swift.jpeg",
     percent: "65%",
   },
   {
+    id: 7,
+    title: "Firebase",
+    image: "/images/firebase.svg",
+    percent: "85%",
+  },
+  {
     id: 8,
-    title: "Api's",
+    title: "REST APIs",
     image: "/images/api.jpeg",
-    percent: "55%",
+    percent: "90%",
   },
   {
     id: 9,
-    title: "Firebase",
-    image: "/images/firebase.svg",
-    percent: "75%",
+    title: "WebSockets",
+    image: "/images/api.jpeg",
+    percent: "80%",
   },
   {
     id: 10,
     title: "SQLite",
     image: "/images/sqlite.jpeg",
-    percent: "35%",
+    percent: "60%",
   },
 ];
 
 export const clientReviews = [
   {
-    name: "John Doe",
+    name: "Client Review",
     review:
-      "Exceptional service! The team delivered exactly what we needed on time. Very professional",
+      "Delivered reliable mobile features with strong communication, clean implementation, and attention to detail.",
     rating: 5,
-    profession: "Marketing Manager",
+    profession: "Project Client",
     image: "/images/u1.jpg",
   },
   {
-    name: "Jane Smith",
+    name: "Client Review",
     review:
-      "Highly skilled developers who understand the client's vision and execute perfectly.",
-    rating: 4.8,
-    profession: "Business Owner",
+      "Strong Flutter development skills with a focus on responsive UI, APIs, and production-ready mobile applications.",
+    rating: 5,
+    profession: "Business Client",
     image: "/images/u2.jpg",
   },
   {
-    name: "Michael Johnson",
+    name: "Client Review",
     review:
-      "Great communication and excellent results. Our new site performs beautifully.",
-    rating: 4.6,
-    profession: "Project Coordinator",
+      "Professional development workflow, good debugging skills, and consistent delivery across mobile projects.",
+    rating: 5,
+    profession: "Product Client",
     image: "/images/u3.jpg",
   },
   {
-    name: "Emily Brown",
+    name: "Client Review",
     review:
-      "Professional, efficient, and highly knowledgeable. Would definitely recommend their services!",
-    rating: 4.9,
-    profession: "Creative Director",
+      "Experienced in turning product requirements into scalable and maintainable Flutter applications.",
+    rating: 5,
+    profession: "Project Manager",
     image: "/images/u4.jpg",
   },
 ];
@@ -213,36 +217,44 @@ export const clientReviews = [
 export const blogs = [
   {
     id: 1,
-    title: "Top app Development Trends to Watch in 2024",
+    title: "Flutter App Architecture: MVVM and Clean Architecture",
     summary:
-      "Explore the key app development trends for 2024 and their impact on your business.",
-    date: "August 18, 2024",
+      "Practical approaches to structuring maintainable and scalable Flutter applications using modern architecture patterns.",
+    date: "2026",
     image: "/images/b1.jpg",
-    url: "https://explodingtopics.com/blog/app-trends",
+    url: "https://docs.flutter.dev/app-architecture",
   },
   {
     id: 2,
-    title: "Why Your Business Needs a Custom app Application",
+    title: "Flutter State Management with Bloc, Riverpod and GetX",
     summary:
-      "Discover why custom app applications are crucial for driving business growth and efficiency.",
-    date: "August 10, 2024",
+      "A practical overview of state management approaches for building predictable and maintainable Flutter applications.",
+    date: "2026",
     image: "/images/b2.jpg",
-    url: "https://medium.com/@lizakosh4/why-every-business-needs-custom-application-development-to-stay-ahead-9df2402c6265",
+    url: "https://docs.flutter.dev/data-and-backend/state-mgmt",
   },
   {
     id: 3,
-    title: "The Importance of app Speed Optimization",
+    title: "Building Reliable Flutter Apps with REST APIs",
     summary:
-      "Understand how app speed impacts user experience and learn essential optimization tips.",
-    date: "July 25, 2024",
+      "Best practices for API integration, error handling, networking, and responsive mobile experiences.",
+    date: "2026",
     image: "/images/b3.jpg",
-    url: "https://www.ibm.com/think/insights/application-performance-optimization",
+    url: "https://docs.flutter.dev/cookbook/networking",
   },
 ];
 
 export const contactData = {
-  phone: "+92(3129739152)",
-  email: "hasnainhaiderbs2099@gmail.com",
-  address: " Islamabad,Pakistan",
+  phone: "03129739152",
+  email: "hasnainhaider7676@gmail.com",
+  address: "Islamabad, Pakistan",
+  github: "https://github.com/Hasnainhai",
+  linkedin: "https://www.linkedin.com/in/hassnain-haider-549525225/",
+  website: "https://portfolio-tau-flame-25.vercel.app/",
 };
+'''
 
+path = Path("/mnt/data/portfolioData_updated.js")
+path.write_text(content, encoding="utf-8")
+print(f"Created: {path}")
+print(f"Size: {path.stat().st_size} bytes")

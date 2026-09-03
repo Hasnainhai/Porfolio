@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''export const BaseInfo = {
+export const BaseInfo = {
   name: "HASSNAIN HAIDER",
   position: "Flutter Developer | Mobile Application Developer",
   description:
@@ -81,19 +79,19 @@ export const projectData = [
   {
     id: 1,
     title: "Gemini Secure - Gated Community & Security Management",
-    url: "https://play.google.com/store/apps/details?id=com.geminisecure.nextgen&pcampaignid=web_share",
+    url: "https://play.google.com/store/apps/details?id=com.geminisecure.nextgen",
     video: "/videos/project1.mp4",
   },
   {
     id: 2,
     title: "Rajasthan Dry Fruits House - E-Commerce Application",
-    url: "https://play.google.com/store/apps/details?id=com.rjfruits&hl=en",
+    url: "https://play.google.com/store/apps/details?id=com.rjfruits",
     video: "/videos/project2.mp4",
   },
   {
     id: 3,
     title: "Citta23 - Grocery Delivery & Seller Center",
-    url: "https://play.google.com/store/apps/details?id=br.com.w12.programafm&hl=en",
+    url: "https://play.google.com/store/apps/details?id=br.com.w12.programafm",
     video: "/videos/project3.mp4",
   },
   {
@@ -252,9 +250,3 @@ export const contactData = {
   linkedin: "https://www.linkedin.com/in/hassnain-haider-549525225/",
   website: "https://portfolio-tau-flame-25.vercel.app/",
 };
-'''
-
-path = Path("/mnt/data/portfolioData_updated.js")
-path.write_text(content, encoding="utf-8")
-print(f"Created: {path}")
-print(f"Size: {path.stat().st_size} bytes")

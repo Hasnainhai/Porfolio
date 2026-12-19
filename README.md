@@ -1,36 +1,15 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Hassnain Haider — personal portfolio
 
-## Getting Started
+The Next.js App Router site for [portfolio-tau-flame-25.vercel.app](https://portfolio-tau-flame-25.vercel.app/). It includes mobile app demonstrations, work history and a comparison of real-time inference measurements.
 
-First, run the development server:
+## Development
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Use Node.js 22.13 or newer for the tests. Run `npm ci` and `npm run dev`, then open http://localhost:3000. Run `npm test`, `npm run typecheck` and `npm run build` before publishing. Use `npm start` to review the production build. The site does not require API keys. Contact uses email and a clipboard shortcut.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Updating content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- Edit the profile, experience and project list in `Data/data.ts`. Keep each project ID stable. Artwork in `components/Projects.tsx` is illustrative for projects that have no recording.
+- Each demo number selects both `public/videos/projectN.mp4` and `public/previews/N.webp`. The number follows the app even when rearranging the cards. Use silent, web-ready excerpts that omit sign-in, payment and account details.
+- Keep the download at `public/Hassnain-Haider-CV.pdf` suitable for public sharing. Leave application paperwork and referee contact details private.
+- Benchmark figures in `components/Interactive.tsx` come from the [research notes](https://github.com/Hasnainhai/section23-onnx-freertos-experiments/blob/main/RESEARCH_NOTE.md). Mean latency and periodic deadline misses are distinct tests.
+- Check project dialogs, filters, keyboard navigation, contact links and the downloadable PDF on a narrow screen as well as desktop.

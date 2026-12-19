@@ -1,252 +1,208 @@
-export const BaseInfo = {
-  name: "HASSNAIN HAIDER",
-  position: "Flutter Developer | Mobile Application Developer",
-  description:
-    "Mobile Application Developer with 5+ years of experience building scalable Android and iOS applications using Flutter and Dart. Skilled in MVVM, clean architecture, Bloc, Riverpod, GetX, REST APIs, WebSockets, Firebase, and third-party integrations. Experienced in delivering secure, high-performance applications deployed on Google Play Store and Apple App Store.",
-  profilePic: "/images/hero1.png",
-};
-
-export const aboutInfo = {
-  title: "Building Scalable Mobile Experiences with Flutter",
-  description:
-    "Hi, I'm Hassnain Haider, a Mobile Application Developer with 5+ years of experience building scalable Android and iOS applications using Flutter and Dart. I specialize in clean architecture, MVVM, state management, REST API and WebSocket integration, Firebase services, responsive UI, performance optimization, and third-party SDK integrations.",
-  client: "7+",
-  experience: "5+",
-  project: "15+",
-  website: "5+",
-};
-
-export const servicesData = [
-  {
-    id: 1,
-    title: "Mobile App Development",
-    description:
-      "Scalable cross-platform Android and iOS applications built with Flutter and Dart.",
-    icon: "/images/s1.png",
-  },
-  {
-    id: 2,
-    title: "E-commerce Apps",
-    description:
-      "Secure shopping applications with product catalogs, cart flows, orders, vendor modules, and payments.",
-    icon: "/images/s2.png",
-  },
-  {
-    id: 3,
-    title: "API Integration",
-    description:
-      "Reliable REST API and WebSocket integration for scalable, real-time mobile experiences.",
-    icon: "/images/s3.png",
-  },
-  {
-    id: 4,
-    title: "UI/UX Implementation",
-    description:
-      "Responsive, reusable interfaces converted from Figma and modern product designs.",
-    icon: "/images/s4.png",
-  },
-  {
-    id: 5,
-    title: "Firebase Solutions",
-    description:
-      "Firebase Authentication, Firestore, Realtime Database, and Cloud Messaging integrations.",
-    icon: "/images/s5.png",
-  },
-  {
-    id: 6,
-    title: "Real-Time Features",
-    description:
-      "Live tracking, notifications, chat, synchronization, and real-time application updates.",
-    icon: "/images/s6.png",
-  },
-  {
-    id: 7,
-    title: "Performance Optimization",
-    description:
-      "App optimization focused on responsiveness, reliability, network efficiency, and maintainability.",
-    icon: "/images/s7.png",
-  },
-  {
-    id: 8,
-    title: "App Deployment & Maintenance",
-    description:
-      "Production-ready Android and iOS builds, debugging, testing, maintenance, and release support.",
-    icon: "/images/s8.png",
-  },
-];
-
-export const projectData = [
-  {
-    id: 1,
-    title: "Gemini Secure - Gated Community & Security Management",
-    url: "https://play.google.com/store/apps/details?id=com.geminisecure.nextgen",
-    video: "/videos/project1.mp4",
-  },
-  {
-    id: 2,
-    title: "Rajasthan Dry Fruits House - E-Commerce Application",
-    url: "https://play.google.com/store/apps/details?id=com.rjfruits",
-    video: "/videos/project2.mp4",
-  },
-  {
-    id: 3,
-    title: "Citta23 - Grocery Delivery & Seller Center",
-    url: "https://play.google.com/store/apps/details?id=br.com.w12.programafm",
-    video: "/videos/project3.mp4",
-  },
-  {
-    id: 4,
-    title: "Nanny Fairy - Subscription-Based Service Marketplace",
-    url: "https://github.com/IntralinkTechnology/nanny_fairy",
-    video: "/videos/project4.mp4",
-  },
-  {
-    id: 5,
-    title: "Wave Rider - Ride Booking Application",
-    url: "https://github.com/Hasnainhai",
-    video: "/videos/project5.mp4",
-  },
-  {
-    id: 6,
-    title: "ZaroZar - Multi-Vendor E-Commerce Application",
-    url: "https://github.com/Hasnainhai/Zarozar",
-    video: "/videos/project6.mp4",
-  },
-];
-
-export const skillsData = [
-  {
-    id: 1,
-    title: "Flutter",
-    image: "/images/flutter.jpeg",
-    percent: "95%",
-  },
-  {
-    id: 2,
-    title: "Dart",
-    image: "/images/dart.jpeg",
-    percent: "95%",
-  },
-  {
-    id: 3,
-    title: "Android",
-    image: "/images/android.jpeg",
-    percent: "85%",
-  },
-  {
-    id: 4,
-    title: "iOS",
-    image: "/images/ios.jpeg",
-    percent: "80%",
-  },
-  {
-    id: 5,
-    title: "Kotlin",
-    image: "/images/kotlin.jpeg",
-    percent: "70%",
-  },
-  {
-    id: 6,
-    title: "Swift",
-    image: "/images/swift.jpeg",
-    percent: "65%",
-  },
-  {
-    id: 7,
-    title: "Firebase",
-    image: "/images/firebase.svg",
-    percent: "85%",
-  },
-  {
-    id: 8,
-    title: "REST APIs",
-    image: "/images/api.jpeg",
-    percent: "90%",
-  },
-  {
-    id: 9,
-    title: "WebSockets",
-    image: "/images/api.jpeg",
-    percent: "80%",
-  },
-  {
-    id: 10,
-    title: "SQLite",
-    image: "/images/sqlite.jpeg",
-    percent: "60%",
-  },
-];
-
-export const clientReviews = [
-  {
-    name: "Client Review",
-    review:
-      "Delivered reliable mobile features with strong communication, clean implementation, and attention to detail.",
-    rating: 5,
-    profession: "Project Client",
-    image: "/images/u1.jpg",
-  },
-  {
-    name: "Client Review",
-    review:
-      "Strong Flutter development skills with a focus on responsive UI, APIs, and production-ready mobile applications.",
-    rating: 5,
-    profession: "Business Client",
-    image: "/images/u2.jpg",
-  },
-  {
-    name: "Client Review",
-    review:
-      "Professional development workflow, good debugging skills, and consistent delivery across mobile projects.",
-    rating: 5,
-    profession: "Product Client",
-    image: "/images/u3.jpg",
-  },
-  {
-    name: "Client Review",
-    review:
-      "Experienced in turning product requirements into scalable and maintainable Flutter applications.",
-    rating: 5,
-    profession: "Project Manager",
-    image: "/images/u4.jpg",
-  },
-];
-
-export const blogs = [
-  {
-    id: 1,
-    title: "Flutter App Architecture: MVVM and Clean Architecture",
-    summary:
-      "Practical approaches to structuring maintainable and scalable Flutter applications using modern architecture patterns.",
-    date: "2026",
-    image: "/images/b1.jpg",
-    url: "https://docs.flutter.dev/app-architecture",
-  },
-  {
-    id: 2,
-    title: "Flutter State Management with Bloc, Riverpod and GetX",
-    summary:
-      "A practical overview of state management approaches for building predictable and maintainable Flutter applications.",
-    date: "2026",
-    image: "/images/b2.jpg",
-    url: "https://docs.flutter.dev/data-and-backend/state-mgmt",
-  },
-  {
-    id: 3,
-    title: "Building Reliable Flutter Apps with REST APIs",
-    summary:
-      "Best practices for API integration, error handling, networking, and responsive mobile experiences.",
-    date: "2026",
-    image: "/images/b3.jpg",
-    url: "https://docs.flutter.dev/cookbook/networking",
-  },
-];
-
-export const contactData = {
-  phone: "03129739152",
-  email: "hasnainhaider7676@gmail.com",
-  address: "Islamabad, Pakistan",
+export const profile = {
+  name: "Hassnain Haider",
+  location: "Gilgit, Pakistan",
+  email: "hasnainhaiderbs2099@gmail.com",
   github: "https://github.com/Hasnainhai",
   linkedin: "https://www.linkedin.com/in/hassnain-haider-549525225/",
-  website: "https://portfolio-tau-flame-25.vercel.app/",
+  cv: "/Hassnain-Haider-CV.pdf",
+  site: "https://portfolio-tau-flame-25.vercel.app/",
 };
+export const researchURL =
+  profile.github + "/section23-onnx-freertos-experiments";
+
+export const filters = [
+  "All projects",
+  "Mobility",
+  "Commerce",
+  "Services",
+] as const;
+export type Category = Exclude<(typeof filters)[number], "All projects">;
+export type Project = {
+  id: string;
+  name: string;
+  group: Category;
+  type: string;
+  summary: string;
+  detail: string;
+  tools: string[];
+  color: string;
+  demo?: 1 | 2 | 3 | 4 | 5 | 6;
+  link?: { label: string; href: string };
+};
+
+// Recording numbers belong to the actual app in the footage, never the list order.
+export const projects: Project[] = [
+  {
+    id: "karakoram",
+    name: "Karakoram Cabs",
+    group: "Mobility",
+    type: "Ride booking",
+    summary:
+      "Choose a destination in Gilgit and check the route before requesting a cab.",
+    detail:
+      "I built the booking flow around the map. Riders can see the pickup point, destination and suggested fare together before they send a request. The demo follows a trip to Gilgit Airport.",
+    tools: ["Flutter", "Dart", "Google Maps"],
+    color: "peach",
+    demo: 1,
+  },
+  {
+    id: "citta",
+    name: "Citta23",
+    group: "Commerce",
+    type: "Grocery & retail",
+    summary: "Grocery and fashion shopping in a single mobile storefront.",
+    detail:
+      "I worked on the shopping flow from browsing a category to reviewing a basket. Shoppers can switch between food and fashion, add items from a product card and change quantities before checkout.",
+    tools: ["Flutter", "Product catalogue", "Cart"],
+    color: "rose",
+    demo: 2,
+  },
+  {
+    id: "emos",
+    name: "Emos",
+    group: "Services",
+    type: "Healthcare",
+    summary:
+      "A way for patients to find hospitals, compare doctors and book appointments.",
+    detail:
+      "The booking flow connects patient selection, hospital search and available times. I worked on the screens that take someone from the directory to a specific doctor and appointment slot.",
+    tools: ["Flutter", "Search", "Scheduling"],
+    color: "mint",
+    demo: 6,
+  },
+  {
+    id: "gemini",
+    name: "Gemini Secure",
+    group: "Services",
+    type: "Community access",
+    summary: "Visitor approvals and live access logs for gated communities.",
+    detail:
+      "At NextGen Studio, I built visitor approval screens, access logs and permissions for six user roles. I integrated REST APIs and WebSockets so residents and security staff could see updates as they happened.",
+    tools: ["Flutter", "WebSockets", "REST APIs"],
+    color: "lilac",
+    link: {
+      label: "View on Google Play",
+      href: "https://play.google.com/store/apps/details?id=com.geminisecure.nextgen",
+    },
+  },
+  {
+    id: "wave",
+    name: "Wave Rider & Wave Driver",
+    group: "Mobility",
+    type: "Live ride tracking",
+    summary:
+      "Two apps that keep the rider and driver in sync throughout a trip.",
+    detail:
+      "At Wave Solutions, I worked on both sides of the journey. I integrated Google Maps with Firebase Realtime Database for live tracking and built an administration panel for user accounts, content and permissions.",
+    tools: ["Flutter", "GetX", "Firebase", "Google Maps"],
+    color: "blue",
+  },
+  {
+    id: "sawari",
+    name: "Sawari.pk",
+    group: "Mobility",
+    type: "Final-year project",
+    summary:
+      "A ride booking and driver tracking platform for my computer science degree.",
+    detail:
+      "For my final-year project at Karakoram International University, I built a platform that connects passengers with drivers. Seeing how quickly a location update can become outdated led me to think more closely about timing in software.",
+    tools: ["Flutter", "Provider", "Dart"],
+    color: "butter",
+    link: {
+      label: "View source on GitHub",
+      href: profile.github + "/sawari.pk",
+    },
+  },
+  {
+    id: "nanny",
+    name: "Nanny Fairy",
+    group: "Services",
+    type: "Care marketplace",
+    summary: "A weekly availability planner for people offering care services.",
+    detail:
+      "I worked on a service marketplace where providers can find nearby requests and manage their schedule. The availability editor lets them choose different morning, afternoon and evening slots for each day.",
+    tools: ["Flutter", "Scheduling", "Marketplace"],
+    color: "lilac",
+    demo: 5,
+  },
+  {
+    id: "zarozar",
+    name: "ZaroZar",
+    group: "Commerce",
+    type: "Multi-vendor shopping",
+    summary:
+      "Search across categories and browse products from multiple sellers.",
+    detail:
+      "I connected the storefront to APIs for products and stores. A shopper can search the catalogue, explore a seller’s selection and add products to a shared basket.",
+    tools: ["Flutter", "REST APIs", "Search"],
+    color: "butter",
+    demo: 3,
+  },
+  {
+    id: "rajasthan",
+    name: "Rajasthan Dry Fruit House",
+    group: "Commerce",
+    type: "Food retail",
+    summary:
+      "A mobile shop for dry fruits, nuts and snacks with order tracking.",
+    detail:
+      "I worked on the catalogue, basket and order history. Customers can browse by category, review the total and follow an order through its different stages.",
+    tools: ["Flutter", "REST APIs", "Order tracking"],
+    color: "peach",
+    demo: 4,
+    link: {
+      label: "View on Google Play",
+      href: "https://play.google.com/store/apps/details?id=com.rjfruits",
+    },
+  },
+  {
+    id: "carlo",
+    name: "Carlo",
+    group: "Services",
+    type: "Freelance project",
+    summary: "A subscription service for families booking local help.",
+    detail:
+      "As a freelance mobile developer, I built and deployed the app for families looking for services such as cleaning, tutoring and fitness classes. I integrated Stripe and PayPal for subscriptions, recurring billing and invoices.",
+    tools: ["Flutter", "Stripe", "PayPal"],
+    color: "mint",
+  },
+];
+
+export const experience = [
+  [
+    "2020 – Present",
+    "Freelance mobile developer",
+    "Fiverr & Upwork",
+    "I take apps from design through testing and release, including Carlo, a home services marketplace.",
+  ],
+  [
+    "Mar – Aug 2026",
+    "Flutter developer",
+    "Linkopify",
+    "Built reusable Android and iOS components and connected third-party services to the apps.",
+  ],
+  [
+    "Sep 2025 – May 2026",
+    "Flutter developer",
+    "NextGen Studio",
+    "Built permissions, visitor approvals and live notifications for Gemini Secure.",
+  ],
+  [
+    "Jan – Jun 2025",
+    "Mobile developer",
+    "Wave Solutions",
+    "Developed ride tracking for Wave Rider and Wave Driver, along with their administration panel.",
+  ],
+  [
+    "May – Nov 2024",
+    "IT project coordinator",
+    "GBMarketers",
+    "Coordinated project schedules and tracked risks, progress and unresolved issues.",
+  ],
+  [
+    "Dec 2023 – Jun 2024",
+    "Mobile development trainer",
+    "Intraklink Technologies",
+    "Taught practical workshops and reviewed students’ projects in Gilgit.",
+  ],
+] as const;

@@ -1,49 +1,35 @@
 import type { Metadata } from "next";
-import { Sora } from "next/font/google";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/space-grotesk";
 import "./globals.css";
-import ResponsiveNav from "@/components/Home/Navbar/ResponsiveNav";
-import Footer from "@/components/Home/Footer/Footer";
-import ScrollToTop from "@/components/Helper/ScrollToTop";
-import AnimatedCursor from "react-animated-cursor";
+import { profile } from "@/Data/data";
 
-const font = Sora({
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800"],
-  subsets: ["latin"],
-});
-
+const title = "Hassnain Haider — Flutter Developer & Embedded AI";
+const description =
+  "Mobile apps, project demos and embedded AI experiments by Hassnain Haider, a Flutter developer based in Gilgit, Pakistan.";
 export const metadata: Metadata = {
-  title: "Webdev Portfolio",
-  description: "Webdev portfolio with next js",
+  metadataBase: new URL(profile.site),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title,
+    description,
+    type: "website",
+    url: "/",
+    images: ["/images/hero1.png"],
+  },
+  authors: [{ name: profile.name, url: profile.github }],
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className="custom-scrollbar">
-      <body className={font.className}>
-        <div className="hidden md:block">
-          <AnimatedCursor
-            innerSize={8}
-            outerSize={35}
-            innerScale={2}
-            outerScale={2}
-            outerAlpha={0}
-            innerStyle={{
-              backgroundColor: "white",
-            }}
-            outerStyle={{
-              border: "3px solid white",
-            }}
-          />
-        </div>
-        <ResponsiveNav />
-        {children}
-        <Footer />
-        <ScrollToTop />
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }

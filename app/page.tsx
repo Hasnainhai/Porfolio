@@ -9,11 +9,11 @@ function Portrait() {
     <div className="portrait">
       <div className="portrait-photo">
         <Image
-          src="/images/hero1.png"
-          alt="Hassnain Haider"
-          width={800}
-          height={800}
-          sizes="(max-width: 700px) 70vw, 420px"
+          src={profile.portrait}
+          alt={profile.name}
+          width={491}
+          height={509}
+          unoptimized
           preload
         />
       </div>

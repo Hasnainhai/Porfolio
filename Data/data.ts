@@ -1,5 +1,6 @@
 export const profile = {
   name: "Hassnain Haider",
+  portrait: "/images/hassnain-haider.webp",
   location: "Gilgit, Pakistan",
   email: "hasnainhaiderbs2099@gmail.com",
   github: "https://github.com/Hasnainhai",

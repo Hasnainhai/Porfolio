@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description,
     type: "website",
     url: "/",
-    images: ["/images/hero1.png"],
+    images: [{ url: profile.portrait, alt: profile.name }],
   },
   authors: [{ name: profile.name, url: profile.github }],
 };
